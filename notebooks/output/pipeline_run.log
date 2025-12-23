@@ -1,0 +1,40 @@
+2025-12-23 11:33:27,660 | INFO     | info | ============================================================
+2025-12-23 11:33:27,660 | INFO     | info | FITTING PIPELINE TO DATA
+2025-12-23 11:33:27,660 | INFO     | info | Input shape: (50, 590)
+2025-12-23 11:33:27,660 | INFO     | info | ============================================================
+2025-12-23 11:33:27,660 | INFO     | info | 
+--- Step 1: Missing Value Analysis ---
+2025-12-23 11:33:27,699 | INFO     | info | 
+--- Step 2: Constant Column Detection ---
+2025-12-23 11:33:27,777 | INFO     | info | 
+--- Step 3: Feature Type Inference ---
+2025-12-23 11:33:27,843 | INFO     | info | 
+--- Step 4: Computing Column Statistics ---
+2025-12-23 11:33:28,028 | INFO     | info | 
+--- Step 5: Computing Outlier Bounds ---
+2025-12-23 11:33:28,082 | INFO     | info | 
+--- Step 6: Correlation Analysis ---
+2025-12-23 11:33:29,440 | INFO     | info | 
+============================================================
+2025-12-23 11:33:29,440 | INFO     | info | PIPELINE FIT COMPLETE
+2025-12-23 11:33:29,441 | INFO     | info | Columns to keep: 448
+2025-12-23 11:33:29,441 | INFO     | info | ============================================================
+2025-12-23 11:33:29,441 | INFO     | info | 
+============================================================
+2025-12-23 11:33:29,441 | INFO     | info | TRANSFORMING DATA
+2025-12-23 11:33:29,441 | INFO     | info | Input shape: (50, 590)
+2025-12-23 11:33:29,442 | INFO     | info | ============================================================
+2025-12-23 11:33:29,442 | INFO     | info | Dropped 142 columns
+2025-12-23 11:33:29,442 | INFO     | info | 
+--- Outlier Detection ---
+2025-12-23 11:33:29,490 | INFO     | info | Detected 763 outliers (3.41%)
+2025-12-23 11:33:29,716 | INFO     | info | 
+--- Missing Value Imputation ---
+2025-12-23 11:33:29,722 | INFO     | info | 
+--- Final Validation ---
+2025-12-23 11:33:29,725 | INFO     | info | 
+============================================================
+2025-12-23 11:33:29,725 | INFO     | info | TRANSFORMATION COMPLETE
+2025-12-23 11:33:29,725 | INFO     | info | Output shape: (50, 448)
+2025-12-23 11:33:29,725 | INFO     | info | ============================================================
+2025-12-23 11:33:29,738 | INFO     | info | Config saved to c:\Users\sjbar\Documents\DataScience\Projects\Data-Cleaning-Pipeline\notebooks\output/pipeline_config.json

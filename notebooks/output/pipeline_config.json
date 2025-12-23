@@ -1,0 +1,18 @@
+{
+  "missing_threshold": 0.6,
+  "missing_strategy": "median",
+  "knn_neighbors": 5,
+  "outlier_strategy": "mad",
+  "outlier_treatment": "cap",
+  "iqr_multiplier": 1.5,
+  "zscore_threshold": 3.0,
+  "mad_threshold": 3.5,
+  "isolation_contamination": 0.05,
+  "constant_threshold": 0.99,
+  "low_variance_threshold": 0.01,
+  "correlation_threshold": 0.95,
+  "require_positive": [],
+  "valid_ranges": {},
+  "log_level": "INFO",
+  "log_file": "c:\\Users\\sjbar\\Documents\\DataScience\\Projects\\Data-Cleaning-Pipeline\\notebooks\\output/pipeline_run.log"
+}
